@@ -222,3 +222,51 @@ a:focus-visible{outline:3px solid var(--mant);outline-offset:3px;border-radius:6
 .claro .nav .nv.on svg{stroke:var(--ink)}
 .foto{position:relative;z-index:1;margin:0 14px;width:100%;max-width:520px;border-radius:30px;overflow:hidden;transform:rotate(1.5deg);box-shadow:0 30px 60px rgba(0,0,0,.45)}
 .foto img{width:100%;height:auto;display:block}
+
+/* Lista de espera (PROVISIONAL: Design no la dibujó; usa sus colores y píldoras) */
+.lista{margin-top:28px;max-width:34em}
+.lista-titulo{display:block;font-size:18px;margin-bottom:10px}
+.lista-fila{display:flex;flex-wrap:wrap;gap:8px}
+.lista input[type=email]{flex:1 1 210px;min-width:0;height:56px;border-radius:999px;border:1.5px solid var(--line2);background:var(--surface);color:var(--fg);padding:0 22px;font:inherit;font-weight:600}
+.lista input[type=email]::placeholder{color:var(--muted)}
+.lista button{height:56px;padding:0 28px;border:0;border-radius:999px;background:var(--coral);color:var(--ink);font:inherit;font-weight:800;cursor:pointer}
+.lista button:disabled{opacity:.6;cursor:default}
+.lista input:focus-visible,.lista button:focus-visible{outline:3px solid var(--lav);outline-offset:2px}
+.lista-acepto{display:flex;gap:10px;align-items:flex-start;margin-top:12px;font-size:14px;line-height:1.4;color:var(--muted)}
+.lista-acepto input{flex:none;width:20px;height:20px;margin:0;accent-color:var(--coral)}
+.lista-acepto a{color:inherit;font-weight:700}
+.lista-estado{margin:10px 0 0;min-height:1.4em;font-size:15px;font-weight:700}
+.lista-estado.mal{color:var(--coral)}
+.miel{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.end .lista{margin:28px auto 0;text-align:left}
+.end .lista-titulo{text-align:center}
+.end .lista input[type=email]{background:#fffdf9;color:var(--ink);border-color:transparent}
+.end .lista input[type=email]::placeholder{color:#6f6257}
+.end .lista button{background:var(--ink);color:var(--fg)}
+.end .lista-acepto{color:var(--ink)}
+.end .lista-acepto input{accent-color:var(--ink)}
+.end .lista-estado{text-align:center}
+.end .lista-estado.mal{color:#8a2a12}
+
+/* Aviso de privacidad y términos, con la skin de la app (Ed, 29/12) */
+.legal{max-width:800px;padding-top:14px;padding-bottom:40px}
+.legal-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-bottom:36px}
+.legal .legal-nav a{display:inline-flex;align-items:center;height:42px;padding:0 18px;border-radius:999px;background:var(--surface);color:var(--fg);font-weight:700;font-size:14px;text-decoration:none}
+.legal .mono{color:var(--coral);margin:0}
+.legal h1{font-size:clamp(38px,9vw,60px);margin:12px 0 0;text-wrap:balance}
+.legal .lead{font-size:18px;line-height:1.55;color:var(--muted);margin:18px 0 0;max-width:56ch}
+.legal a{color:var(--coral)}
+.legal-s{margin-top:46px}
+.legal-s h2{text-wrap:balance;font-stretch:62%;font-weight:800;font-size:clamp(30px,7vw,40px);line-height:1;letter-spacing:-.01em;text-transform:uppercase;margin:10px 0 0}
+.legal-s > p:not(.mono){font-size:16px;line-height:1.68;color:rgba(246,241,233,.88);margin:14px 0 0}
+.legal-cards{display:grid;gap:12px;margin-top:18px}
+.legal-card{background:var(--surface);border-radius:24px;padding:18px 20px}
+.legal-card-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 12px}
+.legal-card h3{margin:0;font-size:16px;font-weight:800}
+.legal-tag{font-family:var(--mono);font-weight:700;font-size:10.5px;letter-spacing:.08em;padding:4px 10px;border-radius:999px;background:var(--line);color:var(--muted);white-space:nowrap}
+.legal-tag.libre{background:var(--salvia);color:var(--ink)}
+.legal-card p{font-size:15px;line-height:1.6;color:var(--muted);margin:10px 0 0}
+.legal-list{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:12px}
+.legal-list li{position:relative;padding-left:24px;line-height:1.6;color:rgba(246,241,233,.88)}
+.legal-list li::before{content:"";position:absolute;left:0;top:.55em;width:10px;height:10px;border-radius:3px;background:var(--coral);transform:rotate(-3deg)}
+.legal-foot{margin:58px 0 0;padding-top:22px;border-top:1px solid var(--line);font-size:13.5px;line-height:1.7;color:var(--muted)}
