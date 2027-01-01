@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["684LM3FYQS.app.ruthere.eventos"],
+        "components": [{ "/": "/e/*", "comment": "Un evento compartido" }]
+      }
+    ]
+  }
+}
