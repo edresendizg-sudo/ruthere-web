@@ -1,1 +1,120 @@
-x
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title data-en="Events · rUthere?">Eventos · rUthere?</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1a1512">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Eventos en rUthere?">
+<meta property="og:description" content="Los eventos de Torreón, Gómez Palacio y Lerdo.">
+<meta property="og:image" content="https://ruthere.app/assets/icon-1024.png">
+<meta property="og:locale" content="es_MX">
+<link rel="icon" href="/assets/icon-1024.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css?v=20270101b">
+<link rel="stylesheet" href="/e/evento.css?v=20270101b">
+<link rel="stylesheet" href="/eventos/eventos.css?v=20270101b">
+</head>
+<body class="evento go">
+<div class="marco">
+  <header class="go-cab">
+    <a class="go-marca" href="/" aria-label="rUthere?, inicio" data-en-label="rUthere?, home"><svg viewBox="0 0 128 128" aria-hidden="true"><rect width="128" height="128" fill="#E2603F"/><path d="M30 29a76 76 0 0168 0" fill="none" stroke="#1F1A16" stroke-width="7" stroke-linecap="round" stroke-opacity=".5"/><path d="M42 43V71a22 22 0 0044 0V43" fill="none" stroke="#1F1A16" stroke-width="14" stroke-linecap="round"/><circle cx="64" cy="112" r="6" fill="#1F1A16"/></svg><span class="wm">r<i>U</i>there<i>?</i></span></a>
+    <div class="go-der">
+      <div class="idiomas" role="group" aria-label="Idioma" data-en-label="Language"><button type="button" data-idioma="es">ES</button><span aria-hidden="true">|</span><button type="button" data-idioma="en">EN</button></div>
+      <a class="go-avisame" href="#descarga" data-sin-tienda data-en="Notify me">Avísame</a>
+      <a class="go-avisame" data-con-tienda hidden data-en="Download">Descargar</a>
+    </div>
+  </header>
+
+  <main class="cuerpo">
+    <p class="aviso" id="cargando" data-en="LOADING EVENTS">CARGANDO LA CARTELERA</p>
+
+    <div id="sin-red" hidden>
+      <p class="aviso" data-en="We couldn’t load the events. Check your connection.">No pudimos cargar la cartelera. Revisa tu conexión.</p>
+      <button type="button" class="boton" id="reintentar" data-en="Try again">Inténtalo otra vez</button>
+    </div>
+
+    <div id="cerrada" hidden>
+      <h1 class="hl nada-titulo" data-en="&lt;b&gt;Coming soon.&lt;/b&gt;"><b>Muy pronto.</b></h1>
+      <p class="nada-texto" data-en="rUthere? events open with the app, on February 28.">Los eventos de rUthere? abren con la app, el 28 de febrero.</p>
+    </div>
+
+    <div id="abierta" hidden>
+      <div class="go-fila">
+        <p class="go-kicker">GO! · GET OUT!</p>
+        <p class="go-ciudad"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 10-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Torreón, Coah</p>
+      </div>
+
+      <div class="tarjeta-iconos">
+        <div class="iconos">
+          <div class="ovalo">
+            <button type="button" class="icono on" style="--c:#E2603F" aria-label="Eventos" data-en-label="Events" data-go="eventos"><svg viewBox="0 0 24 24"><path d="M12 3.5L13.7 8.2L18.5 10L13.7 11.8L12 16.5L10.3 11.8L5.5 10L10.3 8.2Z" stroke-width="1.2" fill="currentColor"/><path d="M18.5 15.5L19.3 17.5L21.3 18.3L19.3 19.1L18.5 21.1L17.7 19.1L15.7 18.3L17.7 17.5Z" stroke-width="1.6"/></svg></button>
+            <button type="button" class="icono" style="--c:#9C9CF2" aria-label="Planes" data-en-label="Plans" data-go="planes"><svg viewBox="0 0 24 24"><path d="M9 6.5C9 7.88 7.88 9 6.5 9C5.12 9 4 7.88 4 6.5C4 5.12 5.12 4 6.5 4C7.88 4 9 5.12 9 6.5Z"/><path d="M20 17.5C20 18.88 18.88 20 17.5 20C16.12 20 15 18.88 15 17.5C15 16.12 16.12 15 17.5 15C18.88 15 20 16.12 20 17.5Z"/><path d="M9 6.5L14 6.5C15.66 6.5 17 7.84 17 9.5L17 15"/><path d="M15 12.5L17 15L19 12.5" stroke-width="1.8"/></svg></button>
+          </div>
+          <button type="button" class="icono" style="--c:#8E9B6B" aria-label="Categorías" data-en-label="Categories" data-panel="categorias"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="6.6" height="6.6" rx="2"/><circle cx="16.7" cy="7.3" r="3.3"/><circle cx="7.3" cy="16.7" r="3.3"/><rect x="13.4" y="13.4" width="6.6" height="6.6" rx="2"/></svg></button>
+          <button type="button" class="icono" style="--c:#EFD36E" aria-label="Filtros" data-en-label="Filters" data-panel="filtros"><svg viewBox="0 0 24 24"><path d="M4 7L13 7M17 7L20 7M4 17L7 17M11 17L20 17"/><circle cx="15" cy="7" r="2.2"/><circle cx="9" cy="17" r="2.2"/></svg></button>
+          <button type="button" class="icono" style="--c:#EFD9CC" aria-label="Fechas" data-en-label="Dates" data-panel="fechas"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="3.5"/><path d="M8 3L8 7M16 3L16 7M3.5 10L20.5 10"/><path d="M8 14L8.01 14M12 14L12.01 14M16 14L16.01 14M8 17.4L8.01 17.4M12 17.4L12.01 17.4" stroke-width="2.4"/></svg></button>
+          <button type="button" class="icono" style="--c:#CFE3D8" aria-label="Buscar" data-en-label="Search" data-panel="buscar"><svg viewBox="0 0 24 24"><path d="M5.33 10.39L13.79 6.3L15.53 9.9L7.07 13.99Z" stroke-width="1.8"/><path d="M13.36 5.4L17.32 3.48L19.93 8.88L15.97 10.8Z" stroke-width="1.8"/><path d="M3.68 13.41L6.2 12.19" stroke-width="2.4"/><path d="M11.21 11.99L7.8 20.6M11.21 11.99L14.62 20.6" stroke-width="1.8"/></svg></button>
+        </div>
+        <div class="control"><button type="button" aria-pressed="false" data-go="twins">Twins</button><button type="button" aria-pressed="true" data-go="todos" data-en="All">Todos</button></div>
+      </div>
+
+      <div class="en-la-app" id="en-la-app" hidden><p id="en-la-app-texto"></p><a href="#descarga" data-en="Notify me">Avísame</a></div>
+
+      <div class="panel" id="panel-categorias" hidden>
+        <p class="rotulo" data-en="CATEGORIES">CATEGORÍAS</p>
+        <div class="riel" id="categorias"></div>
+      </div>
+      <div class="panel" id="panel-filtros" hidden>
+        <p class="rotulo" data-en="FILTERS">FILTROS</p>
+        <div class="seg" id="pago"><button type="button" data-v="todo" data-en="All">Todo</button><button type="button" data-v="gratis" data-en="Free">Gratis</button><button type="button" data-v="pago" data-en="Paid">De paga</button></div>
+      </div>
+      <div class="panel" id="panel-fechas" hidden>
+        <p class="rotulo" data-en="DATES">FECHAS</p>
+        <div class="cuando">
+          <div class="fila-cuando">
+            <div class="seg" id="modo"><button type="button" data-v="todas" data-en="All">Todas</button><button type="button" data-v="dia" data-en="Day">Día</button><button type="button" data-v="semana" data-en="Week">Semana</button><button type="button" data-v="mes" data-en="Month">Mes</button></div>
+            <button type="button" class="volver" id="volver-hoy" hidden data-en="Back to today">Volver a hoy</button>
+          </div>
+          <div class="fila-periodo" id="fila-periodo" hidden><button type="button" class="flecha" id="antes" aria-label="Anterior" data-en-label="Previous">‹</button><p id="periodo"></p><button type="button" class="flecha" id="despues" aria-label="Siguiente" data-en-label="Next">›</button></div>
+          <div class="tira" id="tira" hidden></div>
+        </div>
+      </div>
+      <div class="panel" id="panel-buscar" hidden>
+        <p class="rotulo" data-en="SEARCH">BUSCAR</p>
+        <input class="buscador" id="q" type="search" autocomplete="off" placeholder="Busca por nombre, lugar o etiqueta" data-en-placeholder="Search by name, place or tag">
+      </div>
+
+      <h1 class="titulo-seccion" data-en="&lt;b&gt;Events&lt;/b&gt;"><b>Eventos</b></h1>
+      <p class="rotulo conteo" id="conteo"></p>
+      <div class="lista-ev" id="lista"></div>
+      <div class="caja-vacia" id="vacio" hidden>
+        <p class="caja-titulo" data-en="Nothing here yet. &lt;b&gt;Try a wider range.&lt;/b&gt;">Nada por aquí todavía. <b>Prueba un rango más amplio.</b></p>
+        <div class="vacio-botones"><button type="button" class="vacio-oscuro" id="ver-todos" data-en="See all">Ver todos</button><button type="button" class="vacio-claro" id="ver-mas"></button></div>
+      </div>
+    </div>
+
+    <section class="descarga" id="descarga" aria-labelledby="descarga-titulo">
+      <h2 class="hl" id="descarga-titulo" data-en="The app launches &lt;b&gt;February 28.&lt;/b&gt;">La app sale el <b>28 de febrero.</b></h2>
+      <p data-sin-tienda data-en="Leave your email and we’ll let you know when you can download it.">Deja tu correo y te avisamos cuando puedas descargarla.</p>
+      <a class="boton coral" data-con-tienda hidden data-en="Download the app">Descargar la app</a>
+      <form class="lista" data-lista data-sin-tienda novalidate><div class="lista-fila"><label class="sr" for="lista-correo" data-en="Your email">Tu correo</label><input id="lista-correo" name="correo" type="email" inputmode="email" autocomplete="email" placeholder="tu@correo.com" data-en-placeholder="you@email.com" required><button type="submit" data-en="Join the waitlist">Avísame cuando salga</button></div><input class="miel" type="text" name="empresa" tabindex="-1" autocomplete="off" aria-hidden="true"><label class="lista-acepto"><input type="checkbox" name="mayor" required><span data-en="I'm 18 or older and I accept the &lt;a href=&quot;/aviso-de-privacidad&quot;&gt;privacy notice (in Spanish)&lt;/a&gt;.">Tengo 18 años o más y acepto el <a href="/aviso-de-privacidad">aviso de privacidad</a>.</span></label><p class="lista-estado" role="status" aria-live="polite"></p></form>
+    </section>
+
+    <nav class="pie" aria-label="Pie de página" data-en-label="Footer"><a href="/" data-en="What is rUthere?">Qué es rUthere?</a><a href="/aviso-de-privacidad" data-en="Privacy notice (in Spanish)">Aviso de privacidad</a><a href="/terminos" data-en="Terms (in Spanish)">Términos</a></nav>
+  </main>
+</div>
+
+<noscript><p class="aviso" style="padding:24px">Para ver los eventos activa JavaScript.</p></noscript>
+<script src="/idioma.js?v=20270101b"></script>
+<script src="/lista-config.js" defer></script>
+<script src="/lista.js?v=20270101b" defer></script>
+<script src="/eventos-comun.js?v=20270101b" defer></script>
+<script src="/eventos/eventos.js?v=20270101b" defer></script>
+</body>
+</html>
