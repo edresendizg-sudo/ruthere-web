@@ -1,1 +1,104 @@
-x
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Un evento en rUthere?</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1a1512">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Un evento en rUthere?">
+<meta property="og:description" content="Mira cuándo, dónde y cuánto. La app sale el 28 de febrero.">
+<meta property="og:image" content="https://ruthere.app/assets/icon-1024.png">
+<meta property="og:locale" content="es_MX">
+<link rel="icon" href="/assets/icon-1024.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css?v=20270101b">
+<link rel="stylesheet" href="/e/evento.css?v=20270101b">
+</head>
+<body class="evento">
+<div class="marco">
+  <div class="cab" id="cab">
+    <div class="luz" aria-hidden="true"><img id="luz" alt=""></div>
+    <header class="cab-barra">
+      <a class="cab-atras" href="/eventos/" data-con-evento hidden aria-label="Todos los eventos" data-en-label="All events">←</a>
+      <a class="wm cab-marca" href="/" aria-label="rUthere?, inicio" data-en-label="rUthere?, home">rUthere<i>?</i></a>
+      <div class="idiomas" role="group" aria-label="Idioma" data-en-label="Language"><button type="button" data-idioma="es">ES</button><span aria-hidden="true">|</span><button type="button" data-idioma="en">EN</button></div>
+    </header>
+    <div class="cab-evento" data-con-evento hidden>
+      <div class="poster"><img id="poster" alt=""></div>
+      <p class="kicker" id="kicker"></p>
+      <h1 class="titulo" id="titulo"></h1>
+      <div class="chips" id="chips"></div>
+    </div>
+  </div>
+
+  <main class="cuerpo">
+    <p class="aviso" id="cargando" data-en="Loading…">Cargando…</p>
+
+    <div id="sin-red" hidden>
+      <p class="aviso" data-en="We couldn’t open it. Check your connection.">No se pudo abrir. Revisa tu conexión.</p>
+      <button type="button" class="boton" id="reintentar" data-en="Try again">Inténtalo otra vez</button>
+    </div>
+
+    <div id="cerrada" hidden>
+      <h1 class="hl nada-titulo" data-en="&lt;b&gt;Coming soon.&lt;/b&gt;"><b>Muy pronto.</b></h1>
+      <p class="nada-texto" data-en="rUthere? events open with the app, on February 28.">Los eventos de rUthere? abren con la app, el 28 de febrero.</p>
+    </div>
+
+    <div id="nada" hidden>
+      <h1 class="hl nada-titulo" data-en="This one is &lt;b&gt;in the app.&lt;/b&gt;">Esto se ve <b>en la app.</b></h1>
+      <p class="nada-texto" data-en="It may be a plan between people, or an event that is no longer published.">Puede ser un plan entre personas o un evento que ya no está publicado.</p>
+    </div>
+
+    <div data-con-evento hidden>
+      <div class="fichas">
+        <div class="ficha menta"><p class="rotulo" id="cuando-arriba"></p><p class="hora" id="cuando-hora"></p><p class="dia" id="cuando-dia"></p></div>
+        <div class="ficha menta"><p class="rotulo con-pin" id="donde-ciudad"></p><p class="sitio" id="donde-lugar"></p></div>
+        <div class="ficha mantequilla"><p class="rotulo" id="precio-arriba"></p><p class="precio" id="precio-grande"></p></div>
+      </div>
+
+      <div class="lugar">
+        <div class="lugar-fila"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 10-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><div><p class="lugar-nombre" id="lugar-nombre"></p><p class="lugar-direccion" id="lugar-direccion"></p></div></div>
+        <div class="publica" id="publica-caja"><span class="baldosa" id="publica-inicial" aria-hidden="true"></span><div><p class="publica-rotulo" data-en="Posted by">Lo publica</p><p class="publica-nombre" id="publica-nombre"></p></div></div>
+      </div>
+
+      <div class="acciones">
+        <a class="boton" id="llegar" target="_blank" rel="noopener" data-en="Directions">Cómo llegar</a>
+        <button type="button" class="boton" id="compartir" data-en="Share">Compartir</button>
+      </div>
+      <p class="copiado" id="copiado" role="status" aria-live="polite"></p>
+
+      <p class="resumen" id="resumen"></p>
+      <p class="rotulo de-que-va" id="de-que-va" data-en="WHAT IT’S ABOUT">DE QUÉ VA</p>
+      <div class="chips-linea" id="temas"></div>
+    </div>
+
+    <section class="descarga" id="descarga" aria-labelledby="descarga-titulo">
+      <h2 class="hl" id="descarga-titulo" data-en="The app launches &lt;b&gt;February 28.&lt;/b&gt;">La app sale el <b>28 de febrero.</b></h2>
+      <p data-sin-tienda data-en="Leave your email and we’ll let you know when you can download it.">Deja tu correo y te avisamos cuando puedas descargarla.</p>
+      <a class="boton coral" data-con-tienda hidden data-en="Download the app">Descargar la app</a>
+      <form class="lista" data-lista data-sin-tienda novalidate><div class="lista-fila"><label class="sr" for="lista-correo" data-en="Your email">Tu correo</label><input id="lista-correo" name="correo" type="email" inputmode="email" autocomplete="email" placeholder="tu@correo.com" data-en-placeholder="you@email.com" required><button type="submit" data-en="Join the waitlist">Avísame cuando salga</button></div><input class="miel" type="text" name="empresa" tabindex="-1" autocomplete="off" aria-hidden="true"><label class="lista-acepto"><input type="checkbox" name="mayor" required><span data-en="I'm 18 or older and I accept the &lt;a href=&quot;/aviso-de-privacidad&quot;&gt;privacy notice (in Spanish)&lt;/a&gt;.">Tengo 18 años o más y acepto el <a href="/aviso-de-privacidad">aviso de privacidad</a>.</span></label><p class="lista-estado" role="status" aria-live="polite"></p></form>
+      <p class="abrir" id="abrir-caja" hidden><span data-en="Already have it?">¿Ya la tienes?</span> <a id="abrir" data-en="Open it in the app">Ábrelo en la app</a></p>
+    </section>
+
+    <nav class="pie" aria-label="Pie de página" data-en-label="Footer"><a href="/" data-en="What is rUthere?">Qué es rUthere?</a><a href="/aviso-de-privacidad" data-en="Privacy notice (in Spanish)">Aviso de privacidad</a><a href="/terminos" data-en="Terms (in Spanish)">Términos</a></nav>
+  </main>
+</div>
+
+<div class="barra" id="barra" data-con-evento hidden>
+  <div><p class="barra-rotulo" data-en="TICKET">BOLETO</p><p class="barra-precio" id="barra-precio"></p></div>
+  <a class="barra-boton" id="barra-boton" href="#descarga" data-en="Notify me">Avísame</a>
+</div>
+
+<noscript><p class="aviso" style="padding:24px">Para ver el evento activa JavaScript.</p></noscript>
+<script src="/idioma.js?v=20270101b"></script>
+<script src="/lista-config.js" defer></script>
+<script src="/lista.js?v=20270101b" defer></script>
+<script src="/eventos-comun.js?v=20270101b" defer></script>
+<script src="/e/evento.js?v=20270101b" defer></script>
+</body>
+</html>
