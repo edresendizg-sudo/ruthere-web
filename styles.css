@@ -24,20 +24,21 @@ img,svg{display:block;max-width:100%}
 .brand{display:flex;align-items:center;gap:14px;text-decoration:none}
 .brand svg{width:64px;height:64px;border-radius:19px;transform:rotate(-3deg);flex:none}
 .brand .wm{font-size:54px}
-.top{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding-top:18px}
-.top .brand{grid-column:2;gap:10px}
+/* Ed, 01/01: arriba va la presentación de la app —el símbolo y el nombre, uno sobre otro y grandes—; los enlaces, en las esquinas. */
+.top{display:grid;grid-template-columns:1fr 1fr;row-gap:8px;align-items:center;padding-top:18px}
+.top .brand{grid-column:1 / -1;grid-row:2;justify-self:center;flex-direction:column;gap:24px}
 .a-eventos{grid-column:1;grid-row:1;justify-self:start;font-weight:800;font-size:15px;color:var(--coral);text-decoration:none}
 .a-eventos[hidden]{display:none}
-.top .brand svg{width:44px;height:44px;border-radius:13px}
-.top .brand .wm{font-size:38px}
-.idiomas{grid-column:3;justify-self:end;display:flex;align-items:center;gap:2px;font-family:var(--mono);font-size:12px;color:var(--muted)}
+.top .brand svg{width:150px;height:150px;border-radius:42px}
+.top .brand .wm{font-size:96px}
+.idiomas{grid-column:2;grid-row:1;justify-self:end;display:flex;align-items:center;gap:2px;font-family:var(--mono);font-size:12px;color:var(--muted)}
 .idiomas button{background:none;border:0;border-radius:8px;padding:8px 5px;font:inherit;font-weight:700;color:var(--muted);cursor:pointer}
 .idiomas button[aria-pressed=true]{color:var(--fg);text-decoration:underline;text-underline-offset:4px}
 .idiomas button:focus-visible{outline:3px solid var(--mant);outline-offset:2px}
 
 /* ---------- bloques: una idea cada uno ---------- */
 .bloque{display:grid;gap:28px;padding-top:56px;padding-bottom:16px}
-.portada{padding-top:30px}
+.portada{padding-top:52px}
 .txt h1{font-size:clamp(40px,11vw,68px)}
 .txt h2{font-size:clamp(38px,10.5vw,60px)}
 .txt p{font-size:18px;line-height:1.5;color:var(--muted);margin:16px 0 0;max-width:28em}
@@ -93,15 +94,15 @@ a:focus-visible{outline:3px solid var(--mant);outline-offset:3px;border-radius:6
   .wrap{padding:0 40px}
   .bar{padding-top:30px}
   .top{padding-top:28px}
-  .top .brand svg{width:56px;height:56px;border-radius:16px}
-  .top .brand .wm{font-size:48px}
+  .top .brand svg{width:184px;height:184px;border-radius:52px}
+  .top .brand .wm{font-size:120px}
   .bloque{grid-template-columns:1.1fr .9fr;align-items:center;gap:56px;padding-top:80px;padding-bottom:24px}
-  .portada{padding-top:40px}
+  .portada{padding-top:64px}
   .invertido .pantalla{order:-1}
   .gente{margin-top:96px;padding:64px 40px}
   .end{margin-top:96px;padding:72px 40px 64px}
 }
-@media (max-width:360px){.top .brand svg{width:36px;height:36px}.top .brand .wm{font-size:30px}}
+@media (max-width:360px){.top .brand svg{width:124px;height:124px;border-radius:35px}.top .brand .wm{font-size:78px}}
 
 /* Aviso de privacidad y términos, con la skin de la app (Ed, 29/12) */
 .legal{max-width:800px;padding-top:14px;padding-bottom:40px}
